@@ -38,4 +38,4 @@ The main objective of this project is to develop an interactive product catalogu
 - Add user login and shopping cart functionality.
 
 ## Author
-Your Name
+V.Uthejitha
