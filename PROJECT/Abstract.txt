@@ -1,0 +1,5 @@
+The E-Commerce Product Catalogue is a web-based application designed to display different products in an organized and user-friendly way. It allows users to explore a variety of products by viewing their images, names, prices, and detailed descriptions. Each product is displayed with relevant information to help users understand its features, uses, and specifications.
+
+The website provides a simple and attractive interface where users can easily browse through the available products and find the information they need. It focuses on presenting product details clearly with proper images and descriptions, making it easier for users to compare and explore different items.
+
+The main objective of this project is to develop a responsive and interactive product catalogue website using full-stack web development concepts. It aims to provide a smooth browsing experience while demonstrating how products can be displayed and organized effectively on an e-commerce platform.
